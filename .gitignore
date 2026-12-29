@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Kaggle credentials
+kaggle.json
+.kaggle/
+access_token
+
+# Plant disease dataset
+Plant_Disease_Dataset/
+plant-disease-recognition-dataset.zip
